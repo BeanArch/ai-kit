@@ -1,14 +1,6 @@
 ---
 name: bro
-description: Restate the last message in plain human language, no jargon.
-icon: user
-color: rose
+description: Restate the last message in plain human language, with no jargon.
 ---
 
-# Bro
-
-This skill takes the last message and restates it in plain human language, removing all jargon and technical terms.
-
-Use it when you want to make something clear to someone who is not technical.
-
-Call with: `/bro` or `/bro [the message]`
+Restate your last message. Stop using jargon and speak coherently. State it more simply and concisely, like one human talking to another.
